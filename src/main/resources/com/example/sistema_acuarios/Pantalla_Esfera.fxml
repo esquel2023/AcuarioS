@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.sistema_acuarios.Controladores.EsferaController">
+   <children>
+      <Button fx:id="bt_AceptarEsfera" layoutX="384.0" layoutY="89.0" mnemonicParsing="false" onAction="#OnAceptarEsferaActionButtonClick" text="CREAR ACUARIO" />
+      <TextField fx:id="TA_PiEsfera" layoutX="211.0" layoutY="89.0" prefHeight="16.0" prefWidth="149.0" />
+      <Label fx:id="text" layoutX="29.0" layoutY="2.0" prefHeight="73.0" prefWidth="529.0" text="- ACUARIO ESFERA - ">
+         <font>
+            <Font name="Arial Bold" size="50.0" />
+         </font>
+      </Label>
+      <Label layoutX="77.0" layoutY="90.0" prefHeight="23.0" prefWidth="125.0" text="  INGRESE EL RADIO  : " />
+      <Button fx:id="bt_PrincipalPiramide" layoutX="390.0" layoutY="360.0" mnemonicParsing="false" onAction="#OnMenuPrincipalPiramideActionButtonClick" text="MENU PRINCIPAL" textAlignment="CENTER">
+         <font>
+            <Font name="Arial Bold" size="20.0" />
+         </font>
+      </Button>
+      <Label fx:id="text" layoutX="70.0" layoutY="135.0" prefHeight="23.0" prefWidth="207.0" text="- EL AREA DE LA ESFERA ES DE : " />
+      <Label layoutX="67.0" layoutY="161.0" prefHeight="23.0" prefWidth="207.0" text="- EL VOLUMEN DE LA ESFERA ES DE : " />
+      <Label layoutX="67.0" layoutY="187.0" prefHeight="23.0" prefWidth="207.0" text="- LOS LITROS DE LA ESFERA SON DE : " />
+      <Label fx:id="AreaEsfera" layoutX="296.0" layoutY="137.0" prefHeight="23.0" prefWidth="72.0" />
+      <Label fx:id="VolumenEsfera" layoutX="296.0" layoutY="163.0" prefHeight="23.0" prefWidth="72.0" />
+      <Label fx:id="LitrosEsfera" layoutX="297.0" layoutY="189.0" prefHeight="23.0" prefWidth="72.0" />
+      <Separator layoutX="1.0" layoutY="78.0" prefHeight="4.0" prefWidth="600.0" />
+      <Separator layoutX="11.0" layoutY="124.0" prefHeight="4.0" prefWidth="600.0" />
+      <Separator layoutX="-1.0" layoutY="214.0" prefHeight="4.0" prefWidth="600.0" />
+      <Label layoutX="57.0" layoutY="239.0" text="- TOTAL DE COMIDA DIARIA : " />
+      <Label fx:id="EsferaTotalComida" layoutX="230.0" layoutY="239.0" prefHeight="17.0" prefWidth="72.0" />
+      <Label layoutX="56.0" layoutY="264.0" text="- VOLUMEN OCUPADO : " />
+      <Label fx:id="EsferaVolumenOcupado" layoutX="227.0" layoutY="265.0" prefHeight="17.0" prefWidth="72.0" />
+      <Label layoutX="345.0" layoutY="265.0" text="- VOLUMEN DISPONIBLE :  " />
+      <Label fx:id="EsferaVolumenDisponible" layoutX="499.0" layoutY="265.0" prefHeight="17.0" prefWidth="72.0" />
+      <Label layoutX="345.0" layoutY="239.0" text="- LITROS DISPONIBLE :  " />
+      <Label fx:id="EsferaLitrosDisponibles" layoutX="499.0" layoutY="239.0" prefHeight="17.0" prefWidth="72.0" />
+      <Separator layoutX="2.0" layoutY="294.0" prefHeight="4.0" prefWidth="600.0" />
+      <Button layoutX="130.0" layoutY="312.0" mnemonicParsing="false" onAction="#OnAgregarPezEsferaActionButtonClick" text="AGREGAR PEZ" />
+      <Button layoutX="294.0" layoutY="312.0" mnemonicParsing="false" onAction="#OnAgregarAdornoEsferaActionButtonClick" text="AGREGAR ADORNO" />
+   </children>
+</Pane>

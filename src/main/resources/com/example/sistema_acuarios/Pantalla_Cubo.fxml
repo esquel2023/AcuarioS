@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.sistema_acuarios.Controladores.CuboController">
+   <children>
+      <Button layoutX="337.0" layoutY="77.0" mnemonicParsing="false" onAction="#OnAceptarCuboActionButtonClick" text="CREAR ACUARIO" />
+      <TextField fx:id="TaCubo" layoutX="161.0" layoutY="77.0" prefHeight="23.0" prefWidth="149.0">
+         <font>
+            <Font name="System Italic" size="12.0" />
+         </font>
+      </TextField>
+      <Label fx:id="text" layoutX="60.0" layoutY="1.0" prefHeight="73.0" prefWidth="600.0" text="- ACUARIO CUBO - ">
+         <font>
+            <Font name="Arial Bold" size="50.0" />
+         </font>
+      </Label>
+      <Label layoutX="42.0" layoutY="81.0" prefHeight="17.0" prefWidth="167.0" text="  INGRESE MEDIDA  : " />
+      <Button fx:id="BT_CuboMenuPrincipal" layoutX="392.0" layoutY="359.0" mnemonicParsing="false" onAction="#OnMenuPrincipalCuboActionButtonClick" text="MENU PRINCIPAL" textAlignment="CENTER">
+         <font>
+            <Font name="Arial Bold" size="20.0" />
+         </font>
+      </Button>
+      <Label layoutX="49.0" layoutY="126.0" prefHeight="23.0" prefWidth="248.0" text="- EL AREA DEL ACUARIO CUBO ES DE : " />
+      <Label layoutX="49.0" layoutY="152.0" prefHeight="23.0" prefWidth="248.0" text="- EL VOLUMEN DEL ACUARIO CUBO ES DE : " />
+      <Label layoutX="49.0" layoutY="178.0" prefHeight="23.0" prefWidth="248.0" text="- LOS LITROS DEL ACUARO CUBO SON DE : " />
+      <Label fx:id="AreaCubo" layoutX="289.0" layoutY="126.0" prefHeight="23.0" prefWidth="112.0">
+         <font>
+            <Font name="Arial Bold" size="12.0" />
+         </font>
+      </Label>
+      <Label fx:id="VolumenCubo" layoutX="289.0" layoutY="152.0" prefHeight="23.0" prefWidth="112.0">
+         <font>
+            <Font name="Arial" size="12.0" />
+         </font>
+      </Label>
+      <Label fx:id="LitrosCubo" layoutX="290.0" layoutY="178.0" prefHeight="23.0" prefWidth="112.0">
+         <font>
+            <Font name="Arial" size="12.0" />
+         </font>
+      </Label>
+      <Button layoutX="120.0" layoutY="302.0" mnemonicParsing="false" onAction="#OnAgregarPezCuboActionButtonClick" text="AGREGAR PEZ" />
+      <Label layoutX="47.0" layoutY="229.0" text="- TOTAL DE COMIDA DIARIA : " />
+      <Label fx:id="CuboTotalComida" layoutX="220.0" layoutY="229.0" prefHeight="17.0" prefWidth="72.0" />
+      <Label layoutX="46.0" layoutY="254.0" text="- VOLUMEN OCUPADO : " />
+      <Label fx:id="CuboVolumenOcupado" layoutX="217.0" layoutY="255.0" prefHeight="17.0" prefWidth="72.0" />
+      <Label layoutX="335.0" layoutY="255.0" text="- VOLUMEN DISPONIBLE :  " />
+      <Label fx:id="CuboVolumenDisponible" layoutX="489.0" layoutY="255.0" prefHeight="17.0" prefWidth="72.0" />
+      <Label layoutX="335.0" layoutY="229.0" text="- LITROS DISPONIBLE :  " />
+      <Label fx:id="CuboLitrosDisponibles" layoutX="489.0" layoutY="229.0" prefHeight="17.0" prefWidth="72.0" />
+      <Button layoutX="284.0" layoutY="302.0" mnemonicParsing="false" onAction="#OnAgregarAdornoCuboActionButtonClick" text="AGREGAR ADORNO" />
+      <Separator layoutX="-1.0" layoutY="112.0" prefHeight="3.0" prefWidth="620.0" />
+      <Separator layoutX="-1.0" layoutY="66.0" prefHeight="3.0" prefWidth="620.0" />
+      <Separator layoutX="-2.0" layoutY="207.0" prefHeight="3.0" prefWidth="620.0" />
+      <Separator layoutX="-6.0" layoutY="293.0" prefHeight="3.0" prefWidth="620.0" />
+   </children>
+</Pane>
